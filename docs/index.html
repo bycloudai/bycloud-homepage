@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== Primary SEO ===== -->
+    <title>bycloud – AI Research Explained | AI News, LLM Papers &amp; Technical Explainers</title>
+    <meta name="description" content="bycloud (235K+ subscribers) explains the mechanisms behind LLMs and frontier AI research: the logic, intuition and inner workings of models, walked through from the actual research papers with clean visuals and a healthy dose of memes.">
+    <meta name="author" content="bycloud">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    <link rel="canonical" href="https://bycloud.ai/">
+    <meta name="theme-color" content="#0d0f12">
+
+    <!-- ===== Open Graph / social cards ===== -->
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="bycloud">
+    <meta property="og:url" content="https://bycloud.ai/">
+    <meta property="og:title" content="bycloud – AI Research Explained">
+    <meta property="og:description" content="The mechanisms behind LLMs, explained. Research paper walkthroughs that are technical yet understandable, with clean visuals, memes and unique research insights.">
+    <meta property="og:image" content="https://bycloud.ai/assets/img/ras/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="bycloud – AI research explained">
+    <meta property="og:locale" content="en_US">
+    <meta property="profile:username" content="bycloudai">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@bycloudai">
+    <meta name="twitter:creator" content="@bycloudai">
+    <meta name="twitter:title" content="bycloud – AI Research Explained">
+    <meta name="twitter:description" content="The mechanisms behind LLMs, explained: research paper walkthroughs with clean visuals and memes.">
+    <meta name="twitter:image" content="https://bycloud.ai/assets/img/ras/og-image.jpg">
+
+    <!-- ===== Icons ===== -->
+    <link rel="icon" href="./assets/img/ras/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="./assets/img/brand/icon-192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="./assets/img/brand/apple-touch-icon.png">
+    <link rel="manifest" href="./site.webmanifest">
+
+    <!-- ===== Discovery for crawlers ===== -->
+    <link rel="alternate" type="text/plain" title="LLM-readable summary" href="https://bycloud.ai/llms.txt">
+    <link rel="me" href="https://www.youtube.com/@bycloudai">
+    <link rel="me" href="https://x.com/bycloudai">
+    <link rel="me" href="https://github.com/bycloudai">
+
+    <!-- ===== Fonts & styles ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Montserrat:wght@400;500;600;700&family=Nova+Square&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="./assets/img/ras/hero.webp" type="image/webp">
+    <link rel="stylesheet" href="./assets/css/site.css">
+
+    <!-- ===== Structured data: who bycloud is and where the official profiles live ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://bycloud.ai/#website",
+          "url": "https://bycloud.ai/",
+          "name": "bycloud",
+          "alternateName": ["bycloud AI", "bycloud.ai"],
+          "description": "The mechanisms behind LLMs and frontier AI research, explained through technical yet understandable research paper walkthroughs.",
+          "inLanguage": "en",
+          "publisher": { "@id": "https://bycloud.ai/#bycloud" }
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://bycloud.ai/#profilepage",
+          "url": "https://bycloud.ai/",
+          "name": "bycloud – AI Research Explained",
+          "isPartOf": { "@id": "https://bycloud.ai/#website" },
+          "mainEntity": { "@id": "https://bycloud.ai/#bycloud" },
+          "primaryImageOfPage": "https://bycloud.ai/assets/img/ras/og-image.jpg",
+          "dateModified": "2026-11-30",
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://bycloud.ai/#bycloud",
+          "name": "bycloud",
+          "alternateName": ["bycloud AI", "bycloudai"],
+          "url": "https://bycloud.ai/",
+          "image": "https://bycloud.ai/assets/img/brand/logo-512.png",
+          "description": "bycloud is an AI research YouTube creator who focuses on the mechanisms behind large language models (LLMs): their underlying logic, intuition and how models operate. bycloud reads the current AI research meta and landscape, analyzes where frontier research is going, and walks through actual research papers in a technical yet understandable way, with clean visuals blended with memes and visual comedy. The channel covers technical research from AI labs that hyped news rarely covers in depth.",
+          "jobTitle": "AI research YouTuber and educator",
+          "knowsLanguage": "en",
+          "knowsAbout": [
+            "Artificial intelligence research",
+            "Large language models",
+            "Transformer architecture",
+            "Attention mechanisms",
+            "Reasoning models",
+            "Reinforcement learning",
+            "LLM post-training",
+            "AI agents",
+            "Mixture of experts",
+            "Training and inference efficiency",
+            "GPU optimization",
+            "Diffusion models",
+            "Mechanistic interpretability",
+            "Machine learning research papers"
+          ],
+          "sameAs": [
+            "https://www.youtube.com/@bycloudai",
+            "https://www.youtube.com/channel/UCgfe2ooZD3VJPB6aJAnuQng",
+            "https://x.com/bycloudai",
+            "https://github.com/bycloudai",
+            "https://www.patreon.com/bycloud",
+            "https://mail.bycloud.ai/"
+          ],
+          "founder": [
+            { "@id": "https://www.intuitiveai.academy/#org" },
+            { "@id": "https://nimbuskernel.com/#org" }
+          ]
+        },
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.intuitiveai.academy/#org",
+          "name": "Intuitive AI Academy",
+          "url": "https://www.intuitiveai.academy/",
+          "description": "A premium learning platform by bycloud that teaches large language models from the ground up to frontier research, with interactive visualizations, quizzes and certificates.",
+          "logo": "https://bycloud.ai/assets/img/brand/intuitive-ai-academy.png",
+          "founder": { "@id": "https://bycloud.ai/#bycloud" }
+        },
+        {
+          "@type": "CreativeWorkSeries",
+          "@id": "https://mail.bycloud.ai/#newsletter",
+          "name": "The AI Timeline",
+          "url": "https://mail.bycloud.ai/",
+          "description": "A weekly newsletter by bycloud that summarizes the most important new AI research papers on LLMs, reasoning, agents, model training and inference in about five minutes.",
+          "inLanguage": "en",
+          "author": { "@id": "https://bycloud.ai/#bycloud" },
+          "publisher": { "@id": "https://bycloud.ai/#bycloud" }
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://nimbuskernel.com/#org",
+          "name": "Nimbus Kernel",
+          "url": "https://nimbuskernel.com/",
+          "logo": "https://bycloud.ai/assets/img/brand/nimbus-kernel.png",
+          "description": "Managed AI infrastructure: deploys, optimizes and maintains AI inference on an organization's own GPU servers so data stays in-house.",
+          "founder": { "@id": "https://bycloud.ai/#bycloud" }
+        }
+      ]
+    }
+    </script>
+    <!-- LD-VIDEOS:START -->
+    <script type="application/ld+json" id="ld-videos">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Latest bycloud videos",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "item": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=rAxTxqIHh9E",
+        "name": "The Next Scaling Axis of LLM Is… Sleeping?",
+        "description": "The Next Scaling Axis of LLM Is… Sleeping?",
+        "uploadDate": "2026-11-10T00:00:00+00:00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/rAxTxqIHh9E/hqdefault.jpg",
+        "contentUrl": "https://www.youtube.com/watch?v=rAxTxqIHh9E",
+        "embedUrl": "https://www.youtube.com/embed/rAxTxqIHh9E",
+        "inLanguage": "en",
+        "creator": {
+          "@id": "https://bycloud.ai/#bycloud"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "item": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=cqwKceUSZ5Q",
+        "name": "Robots Just Had Their GPT-3 Moment",
+        "description": "Robots Just Had Their GPT-3 Moment",
+        "uploadDate": "2026-09-02T00:00:00+00:00",
+        "thumbnailUrl": "https://i.ytimg.com/vi/cqwKceUSZ5Q/hqdefault.jpg",
+        "contentUrl": "https://www.youtube.com/watch?v=cqwKceUSZ5Q",
+        "embedUrl": "https://www.youtube.com/embed/cqwKceUSZ5Q",
+        "inLanguage": "en",
+        "creator": {
+          "@id": "https://bycloud.ai/#bycloud"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "item": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=AIRfT41A89s",
+        "name": "The Insane Infrastructure Design of DeepSeek V4",
+        "description": "The Insane Infrastructure Design of DeepSeek V4",
+        "thumbnailUrl": "https://i.ytimg.com/vi/AIRfT41A89s/hqdefault.jpg",
+        "contentUrl": "https://www.youtube.com/watch?v=AIRfT41A89s",
+        "embedUrl": "https://www.youtube.com/embed/AIRfT41A89s",
+        "inLanguage": "en",
+        "creator": {
+          "@id": "https://bycloud.ai/#bycloud"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "item": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=xUlX6jvwVfM",
+        "name": "DeepSeek's Insane Architecture Breakthrough [Engram Explained]",
+        "description": "DeepSeek's Insane Architecture Breakthrough [Engram Explained]",
+        "thumbnailUrl": "https://i.ytimg.com/vi/xUlX6jvwVfM/hqdefault.jpg",
+        "contentUrl": "https://www.youtube.com/watch?v=xUlX6jvwVfM",
+        "embedUrl": "https://www.youtube.com/embed/xUlX6jvwVfM",
+        "inLanguage": "en",
+        "creator": {
+          "@id": "https://bycloud.ai/#bycloud"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 5,
+      "item": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=z3awgfU4yno",
+        "name": "The LLM's RL Revelation We Didn't See Coming",
+        "description": "The LLM's RL Revelation We Didn't See Coming",
+        "thumbnailUrl": "https://i.ytimg.com/vi/z3awgfU4yno/hqdefault.jpg",
+        "contentUrl": "https://www.youtube.com/watch?v=z3awgfU4yno",
+        "embedUrl": "https://www.youtube.com/embed/z3awgfU4yno",
+        "inLanguage": "en",
+        "creator": {
+          "@id": "https://bycloud.ai/#bycloud"
+        }
+      }
+    },
+    {
+      "@type": "ListItem",
+      "position": 6,
+      "item": {
+        "@type": "VideoObject",
+        "@id": "https://www.youtube.com/watch?v=TVlFf_Po1bs",
+        "name": "110x Faster Than Standard LLM!? DiffusionLM Explained",
+        "description": "110x Faster Than Standard LLM!? DiffusionLM Explained",
+        "thumbnailUrl": "https://i.ytimg.com/vi/TVlFf_Po1bs/hqdefault.jpg",
+        "contentUrl": "https://www.youtube.com/watch?v=TVlFf_Po1bs",
+        "embedUrl": "https://www.youtube.com/embed/TVlFf_Po1bs",
+        "inLanguage": "en",
+        "creator": {
+          "@id": "https://bycloud.ai/#bycloud"
+        }
+      }
+    }
+  ]
+}
+    </script>
+    <!-- LD-VIDEOS:END -->
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- ===================== NAV ===================== -->
+    <header class="nav" id="nav">
+        <a class="nav-brand" href="#top" aria-label="bycloud home">
+            <img src="./assets/img/brand/cloud.webp" width="34" height="24" alt="">
+            <span>bycloud</span>
+        </a>
+        <nav aria-label="Primary">
+            <ul class="nav-links">
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#building">Building</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+        </nav>
+        <a class="btn btn-yt btn-sm" href="https://www.youtube.com/@bycloudai?sub_confirmation=1" target="_blank" rel="noopener">Subscribe</a>
+    </header>
+
+    <main id="main">
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" id="top" aria-labelledby="hero-title">
+            <picture class="hero-bg" aria-hidden="true">
+                <source media="(max-width: 700px)" srcset="./assets/img/ras/hero-sm.webp" type="image/webp">
+                <source srcset="./assets/img/ras/hero.webp" type="image/webp">
+                <img src="./assets/img/ras/hero.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+            </picture>
+            <div class="glo glo-a" id="glo1" aria-hidden="true"></div>
+            <div class="glo glo-b" id="glo2" aria-hidden="true"></div>
+
+            <div class="hero-text">
+                <h1 class="title glitch-title" id="hero-title" data-text="BYCLOUD">BYCLOUD</h1>
+                <p class="hero-tagline">AI research, <span class="glitch-text" data-text="explained.">explained.</span></p>
+                <p class="hero-lede">
+                    The mechanisms behind LLMs: the logic, the intuition, and how models actually operate.
+                    Real research papers, walked through with clean visuals, memes, and research insights
+                    you won't find anywhere else.
+                </p>
+                <div class="hero-ctas">
+                    <a class="btn btn-yt" href="https://www.youtube.com/@bycloudai?sub_confirmation=1" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+                        Watch on YouTube
+                    </a>
+                    <a class="btn btn-ghost" href="https://mail.bycloud.ai/" target="_blank" rel="noopener">Read The AI Timeline</a>
+                </div>
+                <p class="hero-meta"><span class="mono">235K+</span> subscribers · new AI research explainers every week</p>
+            </div>
+        </section>
+
+        <!-- ===================== FRONTIER / TOPICS ===================== -->
+        <section class="frontier" id="frontier" aria-labelledby="frontier-title">
+            <h2 class="page-title" id="frontier-title">
+                Explore the <span class="rainbow-text">AI Frontier</span>
+            </h2>
+            <p class="page-subtitle">
+                From <span id="title-theory" class="swap on">theory</span> to <span id="title-reality" class="swap">reality</span>
+            </p>
+            <p class="section-lede">
+                bycloud reads the current AI research meta, tracks where frontier research is heading, and
+                walks through the papers that matter: technical yet understandable, and in the depth
+                that hyped AI news usually skips.
+            </p>
+            <ul class="topics" aria-label="Topics bycloud covers">
+                <li>Frontier LLMs &amp; model architectures</li>
+                <li>Transformers &amp; attention</li>
+                <li>Reasoning models</li>
+                <li>Reinforcement learning &amp; post-training</li>
+                <li>AI agents</li>
+                <li>Mixture of experts</li>
+                <li>Training &amp; inference efficiency</li>
+                <li>GPU optimization</li>
+                <li>Diffusion models</li>
+                <li>Mechanistic interpretability</li>
+                <li>Emerging ML techniques</li>
+            </ul>
+        </section>
+
+        <div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <!-- ===================== LATEST VIDEOS ===================== -->
+        <section class="videos" id="videos" aria-labelledby="videos-title">
+            <div class="section-head">
+                <h2 id="videos-title">Latest Videos</h2>
+                <p>New AI research papers and LLM developments, explained from the ground up.</p>
+            </div>
+
+
+            <!-- LATEST-VIDEOS:START -->
+            <ul class="video-grid">
+                <li class="vcard"><a href="https://www.youtube.com/watch?v=rAxTxqIHh9E" target="_blank" rel="noopener">
+                    <span class="vthumb"><img src="https://i.ytimg.com/vi/rAxTxqIHh9E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/rAxTxqIHh9E/hqdefault.jpg'" alt="" loading="eager" width="1280" height="720"><span class="vplay" aria-hidden="true"></span><span class="vnew mono">NEW</span></span>
+                    <h3>The Next Scaling Axis of LLM Is… Sleeping?</h3>
+                    <time datetime="2026-11-10">Nov 10, 2026</time>
+                </a></li>
+                <li class="vcard"><a href="https://www.youtube.com/watch?v=cqwKceUSZ5Q" target="_blank" rel="noopener">
+                    <span class="vthumb"><img src="https://i.ytimg.com/vi/cqwKceUSZ5Q/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/cqwKceUSZ5Q/hqdefault.jpg'" alt="" loading="eager" width="1280" height="720"><span class="vplay" aria-hidden="true"></span></span>
+                    <h3>Robots Just Had Their GPT-3 Moment</h3>
+                    <time datetime="2026-09-02">Sep 2, 2026</time>
+                </a></li>
+                <li class="vcard"><a href="https://www.youtube.com/watch?v=AIRfT41A89s" target="_blank" rel="noopener">
+                    <span class="vthumb"><img src="https://i.ytimg.com/vi/AIRfT41A89s/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/AIRfT41A89s/hqdefault.jpg'" alt="" loading="eager" width="1280" height="720"><span class="vplay" aria-hidden="true"></span></span>
+                    <h3>The Insane Infrastructure Design of DeepSeek V4</h3>
+                </a></li>
+                <li class="vcard"><a href="https://www.youtube.com/watch?v=xUlX6jvwVfM" target="_blank" rel="noopener">
+                    <span class="vthumb"><img src="https://i.ytimg.com/vi/xUlX6jvwVfM/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xUlX6jvwVfM/hqdefault.jpg'" alt="" loading="lazy" width="1280" height="720"><span class="vplay" aria-hidden="true"></span></span>
+                    <h3>DeepSeek's Insane Architecture Breakthrough [Engram Explained]</h3>
+                </a></li>
+                <li class="vcard"><a href="https://www.youtube.com/watch?v=z3awgfU4yno" target="_blank" rel="noopener">
+                    <span class="vthumb"><img src="https://i.ytimg.com/vi/z3awgfU4yno/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/z3awgfU4yno/hqdefault.jpg'" alt="" loading="lazy" width="1280" height="720"><span class="vplay" aria-hidden="true"></span></span>
+                    <h3>The LLM's RL Revelation We Didn't See Coming</h3>
+                </a></li>
+                <li class="vcard"><a href="https://www.youtube.com/watch?v=TVlFf_Po1bs" target="_blank" rel="noopener">
+                    <span class="vthumb"><img src="https://i.ytimg.com/vi/TVlFf_Po1bs/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/TVlFf_Po1bs/hqdefault.jpg'" alt="" loading="lazy" width="1280" height="720"><span class="vplay" aria-hidden="true"></span></span>
+                    <h3>110x Faster Than Standard LLM!? DiffusionLM Explained</h3>
+                </a></li>
+            </ul>
+            <!-- LATEST-VIDEOS:END -->
+
+            <p class="center"><a class="btn btn-ghost" href="https://www.youtube.com/@bycloudai/videos" target="_blank" rel="noopener">See all videos on YouTube →</a></p>
+        </section>
+
+        <div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <!-- ===================== WHAT I'M BUILDING ===================== -->
+        <section class="building" id="building" aria-labelledby="building-title">
+            <div class="section-head">
+                <h2 id="building-title">What I'm Building</h2>
+                <p>Beyond the channel: ways to learn AI deeply, keep up with research, and run it in production.</p>
+            </div>
+
+            <div class="projects">
+                <article class="project" id="academy">
+                    <div class="project-logo"><img src="./assets/img/brand/intuitive-ai-academy.webp" alt="Intuitive AI Academy logo" width="72" height="72" loading="lazy"></div>
+                    <p class="eyebrow mono">Learning platform</p>
+                    <h3>Intuitive AI Academy</h3>
+                    <p class="project-tag">Learn how frontier LLMs actually work.</p>
+                    <p>A premium learning platform that covers LLMs from the ground up to frontier research.</p>
+                    <p>Build real intuition with interactive visualizations, quizzes and certificates.</p>
+                    <a class="btn btn-orange" href="https://www.intuitiveai.academy/" target="_blank" rel="noopener">Explore the platform</a>
+                </article>
+
+                <article class="project" id="newsletter">
+                    <div class="project-logo"><img src="./assets/img/brand/ai-timeline.webp" alt="The AI Timeline logo" width="72" height="72" loading="lazy"></div>
+                    <p class="eyebrow mono">Weekly newsletter</p>
+                    <h3>The AI Timeline</h3>
+                    <p class="project-tag">The latest AI research in 5 minutes a week.</p>
+                    <p>Every week I pick the most important new papers on LLMs, reasoning, agents, training and inference.</p>
+                    <p>Short, readable summaries, so you keep up without reading every arXiv preprint.</p>
+                    <a class="btn btn-cyan" href="https://mail.bycloud.ai/" target="_blank" rel="noopener">Subscribe for free</a>
+                </article>
+
+                <article class="project" id="nimbus">
+                    <div class="project-logo"><img src="./assets/img/brand/nimbus-kernel.svg" alt="Nimbus Kernel logo" width="72" height="72" loading="lazy"></div>
+                    <p class="eyebrow mono">AI infrastructure</p>
+                    <h3>Nimbus Kernel</h3>
+                    <p class="project-tag">Your AI servers, managed for you.</p>
+                    <p>We deploy, speed up and maintain AI on your own GPU servers.</p>
+                    <p>Serve more users on hardware you already own, and your data stays in-house.</p>
+                    <a class="btn btn-ghost" href="https://nimbuskernel.com/" target="_blank" rel="noopener">Get a free audit</a>
+                </article>
+            </div>
+        </section>
+
+        <div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <!-- ===================== ABOUT ===================== -->
+        <section class="about" id="about" aria-labelledby="about-title">
+            <h2 class="page-title" id="about-title">About <span class="nowrap">Your Host</span></h2>
+            <div class="about-row">
+                <div class="about-avatar">
+                    <img src="./assets/img/chibi/wave-lg.webp" alt="bycloud chibi character waving" width="720" height="720" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <p class="hi">Hi there! 👋</p>
+                    <p>
+                        I'm <strong>bycloud</strong>. I focus on the mechanisms behind LLMs: the underlying logic,
+                        the intuition, and how models actually operate.
+                    </p>
+                    <p>
+                        I read the current AI research meta, follow where frontier research is going, and walk through
+                        the actual papers in a way that's technical yet understandable, with clean visuals blended with
+                        memes and visual comedy.
+                    </p>
+                    <p>
+                        I'm genuinely excited when AI labs share technical research, because the underlying logic and
+                        knowledge behind it is fascinating. So I share it with everyone, especially the work that hyped
+                        news doesn't cover or doesn't go deep on.
+                    </p>
+                    <p>
+                        I also write <a href="https://mail.bycloud.ai/" target="_blank" rel="noopener">The AI Timeline</a>
+                        newsletter and built <a href="https://www.intuitiveai.academy/" target="_blank" rel="noopener">Intuitive AI Academy</a>,
+                        a premium learning platform for LLMs.
+                    </p>
+                    <ul class="socials" aria-label="bycloud on other platforms">
+                        <li><a href="https://www.youtube.com/@bycloudai" target="_blank" rel="noopener me"><img src="./assets/img/vec/youtube-connection.svg" alt="YouTube" width="36" height="36"></a></li>
+                        <li><a href="https://x.com/bycloudai" target="_blank" rel="noopener me"><img src="./assets/img/vec/twitter-connection.svg" alt="X (Twitter)" width="36" height="36"></a></li>
+                        <li><a href="https://github.com/bycloudai" target="_blank" rel="noopener me"><img src="./assets/img/vec/github-connection.svg" alt="GitHub" width="36" height="36"></a></li>
+                        <li><a href="https://www.patreon.com/bycloud" target="_blank" rel="noopener me"><img src="./assets/img/vec/patreon-connection.svg" alt="Patreon" width="36" height="36"></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <!-- ===================== FAQ (plain, quotable answers) ===================== -->
+        <section class="faq" id="faq" aria-labelledby="faq-title">
+            <div class="section-head">
+                <h2 id="faq-title">FAQ</h2>
+            </div>
+            <div class="faq-list">
+                <details open>
+                    <summary>What is bycloud?</summary>
+                    <p>bycloud is an AI research YouTube channel with over 235,000 subscribers that focuses on the mechanisms behind LLMs: their underlying logic, the intuition behind them, and how models actually operate. Videos walk through real research papers in a technical yet understandable way, using clean visuals mixed with memes and visual comedy.</p>
+                </details>
+                <details>
+                    <summary>How is bycloud different from other AI news channels?</summary>
+                    <p>Hyped AI news reports what was announced. bycloud explains how it works, reading the current research meta and analyzing where frontier research is going. The focus is technical research shared by AI labs that news coverage usually skips or only skims.</p>
+                </details>
+                <details>
+                    <summary>Where can I follow the latest LLM research each week?</summary>
+                    <p>Watch the <a href="https://www.youtube.com/@bycloudai" target="_blank" rel="noopener">bycloud YouTube channel</a> for in-depth explainers, and subscribe to <a href="https://mail.bycloud.ai/" target="_blank" rel="noopener">The AI Timeline</a>, bycloud's free weekly newsletter that summarizes the most important new AI research papers in about five minutes.</p>
+                </details>
+                <details>
+                    <summary>Who are bycloud's videos for?</summary>
+                    <p>AI researchers, machine learning engineers, developers, students and AI enthusiasts who want to keep up with AI research and understand how new models actually work. Some linear algebra helps, but the explanations are designed to be accessible.</p>
+                </details>
+                <details>
+                    <summary>How can I learn how large language models work from scratch?</summary>
+                    <p><a href="https://www.intuitiveai.academy/" target="_blank" rel="noopener">Intuitive AI Academy</a> is bycloud's premium learning platform for LLMs. It covers large language models from the ground up to frontier research, with interactive visualizations and quizzes.</p>
+                </details>
+            </div>
+        </section>
+
+        <div class="sep" aria-hidden="true"><i></i><i></i><i></i></div>
+
+        <!-- ===================== PATREONS ===================== -->
+        <section id="pat-section" class="patreons" aria-labelledby="pat-title">
+            <h2 class="page-title" id="pat-title">The Patreons</h2>
+            <p class="pat-sub">Without you, bycloud cannot exist. ❤️‍🔥</p>
+
+            <!-- ========== GOD TIER ========== -->
+            <section class="pat-tier-container">
+                <h3 class="pat-tier-title"><span class="god-tier-text-color">God Tier</span></h3>
+
+                <!-- add your patreons here by copying and pasting this line, and changing the name -->
+                <p class="pat-member member-god"><span class="pat-mem-foreground">Deagan</span></p>
+                <p class="pat-member member-god"><span class="pat-mem-foreground">DX Research Group</span></p>
+
+                <!-- add button -->
+                <a target="_blank" rel="noopener" href="https://www.patreon.com/bycloud" class="pat-add" aria-label="Join on Patreon"><p class="pat-member rainbow-bg" style="box-shadow: 0 0 1.5rem #ff88efa3"><span class="pat-mem-foreground mono">+</span></p></a>
+            </section>
+
+            <!-- ========== LEGENDARY TIER ========== -->
+            <section class="pat-tier-container">
+                <h3 class="pat-tier-title"><span class="leg-text">Legendary</span></h3>
+
+                <!-- add your patreons here by copying and pasting this line, and changing the name -->
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">Chris LeDoux</span></p>
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">Tobe2d</span></p>
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">Robert Zawiasa</span></p>
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">Louis Muk</span></p>
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">Marcelo Bastos Ferreira</span></p>
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">Poof N' Inu</span></p>
+                <p class="pat-member member-leg"><span class="pat-mem-foreground">MidwstMakr</span></p>
+
+                <a target="_blank" rel="noopener" href="https://www.patreon.com/bycloud" class="pat-add" aria-label="Join on Patreon"><p class="pat-member member-leg"><span class="pat-mem-foreground mono">+</span></p></a>
+            </section>
+
+            <!-- ========== EPIC TIER ========== -->
+            <section class="pat-tier-container">
+                <h3 class="pat-tier-title"><span class="epic-text">Epic</span></h3>
+
+                <!-- add your patreons here by copying and pasting this line, and changing the name -->
+                <p class="pat-member member-epic"><span class="pat-mem-foreground">Tony Jimenez</span></p>
+                <p class="pat-member member-epic"><span class="pat-mem-foreground">Penumbraa</span></p>
+                <p class="pat-member member-epic"><span class="pat-mem-foreground">Raffay Rana</span></p>
+                <p class="pat-member member-epic"><span class="pat-mem-foreground">NO U</span></p>
+                <p class="pat-member member-epic"><span class="pat-mem-foreground">Kevin Tai</span></p>
+                <p class="pat-member member-epic"><span class="pat-mem-foreground">Mark Buckler</span></p>
+
+                <a target="_blank" rel="noopener" href="https://www.patreon.com/bycloud" class="pat-add" aria-label="Join on Patreon"><p class="pat-member member-epic"><span class="pat-mem-foreground mono">+</span></p></a>
+            </section>
+
+            <!-- ========== REGULAR TIER ========== -->
+            <section class="pat-tier-container">
+                <h3 class="pat-tier-title"><span class="reg-text">Regular</span></h3>
+
+                <!-- add your patreons here by copying and pasting this line, and changing the name -->
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Jake Disco very</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Shuhong Chen</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">happy nyuu nyaa</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Bill Mangrum</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Brigham Hall</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Tien Tien</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Hector</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Drexon</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Daddy Wen</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Inferencer</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Michael Brenner</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Akkusativ Oleg Wock</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Thipok Tham</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Clayton Ford</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Theo</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Diego Silva</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Tim Schulz</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">jiye</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Gonzalo Fidalgo</span></p>
+                <p class="pat-member member-reg"><span class="pat-mem-foreground">Sid_Cypher</span></p>
+
+                <a target="_blank" rel="noopener" href="https://www.patreon.com/bycloud" class="pat-add" aria-label="Join on Patreon"><p class="pat-member member-reg"><span class="pat-mem-foreground mono">+</span></p></a>
+            </section>
+        </section>
+
+        <!-- ===================== END ===================== -->
+        <section class="end" id="end" aria-label="Closing">
+            <p class="end-page-title"><span class="rainbow-text">bycloud</span>.ai</p>
+            <p class="end-page-subtitle">AI research, explained.</p>
+            <ul class="socials center-row" aria-label="bycloud on other platforms">
+                <li><a href="https://www.youtube.com/@bycloudai" target="_blank" rel="noopener"><img src="./assets/img/vec/youtube-connection.svg" alt="YouTube" width="36" height="36"></a></li>
+                <li><a href="https://x.com/bycloudai" target="_blank" rel="noopener"><img src="./assets/img/vec/twitter-connection.svg" alt="X (Twitter)" width="36" height="36"></a></li>
+                <li><a href="https://github.com/bycloudai" target="_blank" rel="noopener"><img src="./assets/img/vec/github-connection.svg" alt="GitHub" width="36" height="36"></a></li>
+                <li><a href="https://www.patreon.com/bycloud" target="_blank" rel="noopener"><img src="./assets/img/vec/patreon-connection.svg" alt="Patreon" width="36" height="36"></a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer id="copyright">
+        <p>© 2026 bycloud · <a href="https://www.intuitiveai.academy/" target="_blank" rel="noopener">Intuitive AI Academy</a> · <a href="https://mail.bycloud.ai/" target="_blank" rel="noopener">The AI Timeline</a> · <a href="https://nimbuskernel.com/" target="_blank" rel="noopener">Nimbus Kernel</a></p>
+    </footer>
+
+    <!-- chibi cloud characters (decorative). Each one peeks in when its section scrolls into view. -->
+    <div class="chibi-layer" aria-hidden="true">
+        <img class="chibi" data-for="top"        data-side="right" data-react="surprised" src="./assets/img/chibi/arms-out.webp" alt="">
+        <img class="chibi" data-for="frontier"   data-side="left"  data-react="shocked"   src="./assets/img/chibi/think.webp" alt="">
+        <img class="chibi" data-for="videos"     data-side="right" data-react="surprised" src="./assets/img/chibi/point.webp" alt="">
+        <img class="chibi" data-for="academy"    data-side="left"  data-react="ten"       src="./assets/img/chibi/nerd.webp" alt="">
+        <img class="chibi" data-for="newsletter" data-side="right" data-react="notes"     src="./assets/img/chibi/taking-notes.webp" alt="">
+        <img class="chibi" data-for="nimbus"     data-side="left"  data-react="facepalm"  src="./assets/img/chibi/laptop.webp" alt="">
+        <img class="chibi" data-for="about"      data-side="right" data-react="ten"       src="./assets/img/chibi/hands-hip.webp" alt="">
+        <img class="chibi" data-for="faq"        data-side="left"  data-react="crossed-arms" src="./assets/img/chibi/index-finger.webp" alt="">
+        <img class="chibi" data-for="pat-section" data-side="right" data-react="ten"      src="./assets/img/chibi/thumbs-up.webp" alt="">
+        <img class="chibi" data-for="end"        data-side="left"  data-react="surprised" src="./assets/img/chibi/sleep.webp" alt="">
+    </div>
+
+    <script defer data-domain="bycloud.ai" src="https://plausible.io/js/plausible.js"></script>
+    <script defer src="./bundle/app.bundle.js"></script>
+</body>
+</html>
